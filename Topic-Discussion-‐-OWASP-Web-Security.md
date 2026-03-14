@@ -123,8 +123,7 @@ def view_profile_secure(request, user_id):
 
 ### 🏗️ Architecture Diagram:
 
-```mermaid
-graph TD
+```graph TD
     subgraph "Broken Access Control Architecture"
         A[User Request] --> B{Authentication Check}
         B -->|No| C[401 Unauthorized]
